@@ -2,5 +2,6 @@
 <Root signature="{9252F941-DB23-4FCA-AA50-858B33BB4A19}" version="11.40">
 	<children>
 		<child name="Unit1" key="{6E43DAAD-6C1F-4851-ACBE-771927DE607D}" path="Unit1.js" />
+		<child name="Unit2" key="{E1E56CC6-11DD-4818-9B74-4C1B50001FA7}" path="Unit2.js" />
 	</children>
 </Root>
